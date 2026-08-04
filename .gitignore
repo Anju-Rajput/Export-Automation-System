@@ -1,0 +1,27 @@
+# Python
+**/__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+venv/
+backend/venv/
+env/
+.env
+db.sqlite3
+
+# VS Code
+.vscode/
+
+# Node
+node_modules/
+export-automation/node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Mac
+.DS_Store
+
+# Pytest
+.pytest_cache/
